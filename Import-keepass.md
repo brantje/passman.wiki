@@ -1,4 +1,4 @@
-#Import from teampass
+#Import from keepaas 2
 1. Go to File > Export > CSV
 ![Image](http://puu.sh/9P5T2/81a890b3ca.png)
 
