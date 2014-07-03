@@ -1,5 +1,5 @@
-In Firefox
+# Firefox
 ![](http://puu.sh/9Vj5w/17e367145b.png)
 
-Chome
+# Chome
 Tools -> Advanced Tools -> Export to -> LastPass csv file
