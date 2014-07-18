@@ -10,6 +10,6 @@
 
 #Import from keepass 2
 1. Go to file > export
-![](https://cloud.brantje.com/public.php?service=files&t=56517483bd1d0dbcfa889780743827be)
+![](https://cloud.brantje.com/public.php?service=files&t=56517483bd1d0dbcfa889780743827be&download)
 2. Click Keepass CSV (1.x)
-![](https://cloud.brantje.com/public.php?service=files&t=33f00a4adb9db510f0c80bc00cd74e83)
+![](https://cloud.brantje.com/public.php?service=files&t=33f00a4adb9db510f0c80bc00cd74e83&download)
