@@ -1,16 +1,11 @@
-# [Import from keepass 1.xx click here](#import-from-keepass-1)   
-# [Import from keepass 2.xx click here](#import-from-keepass-2)   
+# [Import from keepass 1.xx](#import-from-keepass-1)   
+# [Import from keepass 2.xx](#import-from-keepass-2)   
    
    
     
 
 ***
- 
-   
-   
-   
-   
-   
+
 **Import from keepass 1**
 1. Go to File > Export > CSV   
 ![Image](http://puu.sh/9P5T2/81a890b3ca.png)
