@@ -1,5 +1,5 @@
-[Import from keepass 1.xx click here](#import-from-keepass-1)   
-[Import from keepass 2.xx click here](#import-from-keepass-2)   
+# [Import from keepass 1.xx click here](#import-from-keepass-1)   
+# [Import from keepass 2.xx click here](#import-from-keepass-2)   
    
    
     
@@ -11,7 +11,7 @@
    
    
    
-#Import from keepass 1
+**Import from keepass 1**
 1. Go to File > Export > CSV   
 ![Image](http://puu.sh/9P5T2/81a890b3ca.png)
 
@@ -22,7 +22,7 @@
    
 ***
    
-#Import from keepass 2
+**Import from keepass 2**
 1. Go to file > export   
 ![](https://cloud.brantje.com/public.php?service=files&t=56517483bd1d0dbcfa889780743827be&download)
 2. Click Keepass CSV (1.x)   
